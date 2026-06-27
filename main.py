@@ -82,7 +82,7 @@ while True :
     action = random.choice(actions)
     place_or_thing = random.choice(places_or_things)
 
-    sentence = f"{subject} {action} {place_or_thing}."
+    sentence = f" Headline : {subject} {action} {place_or_thing}."
     print("\n"+sentence)
 
     user_input = input("Do you want another sentence? (yes/no)").strip().lower()
