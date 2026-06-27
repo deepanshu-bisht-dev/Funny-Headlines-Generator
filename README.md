@@ -1,4 +1,4 @@
-# 😂 Funny-Headlines-Generator
+# Funny-Headlines-Generator
 
 **The most chaotic news generator you didn't know you needed.**
 
